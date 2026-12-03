@@ -2,7 +2,7 @@
   "name": "teste-ebac-ui",
   "version": "1.0.0",
   "main": "index.js",
-  "repository": "https://github.com/TiaSuLibertaria/teste-ebac-ui.git",
+  "repository": "https://github.com/TiaSuLibertaria/automacao-cypress-ebac.git",
   "author": "Suelen Oliveira <suelensid@gmail.com>",
   "license": "MIT",
   "scripts": {
